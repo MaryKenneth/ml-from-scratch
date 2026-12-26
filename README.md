@@ -15,9 +15,9 @@ The project focuses on understanding the mathematical foundations of ML algorith
 
 ## Implementations
 
-| Category | Implementation | NumPy | PyTorch |
+| Category | Implementation | NumPy | PyTorch | Tests |
 |---|---|---|---|---|
-| Activations | Softmax | Done | Done | 10 tests
+| Activations | Softmax | Done | Done | 10 tests |
 
 ## Softmax
 
