@@ -7,7 +7,7 @@ The project focuses on understanding the mathematical foundations of ML algorith
 
 ## Objectives
 
-- Implement ML algorithms without relying on high-level library implementations.
+- Implement ML algorithms without using library versions of the algorithm itself (for example torch.softmax).
 - Develop numerically stable and vectorised solutions.
 - Validate implementations against established libraries.
 - Test edge cases and numerical correctness.
@@ -16,8 +16,8 @@ The project focuses on understanding the mathematical foundations of ML algorith
 ## Implementations
 
 | Category | Implementation | NumPy | PyTorch |
-|---|---|---|---|
-| Activations | Softmax | Done | Done |
+|---|---|---|---|---|
+| Activations | Softmax | Done | Done | 10 tests
 
 ## Softmax
 
@@ -63,12 +63,12 @@ Current test results: 10 passed.
 - [ ] Activation functions
 - [ ] Loss functions
 - [ ] Classical machine learning
+- [ ] Evaluation metrics
 - [ ] Neural network components
 - [ ] Attention mechanisms
 - [ ] Transformer architectures
 - [ ] LLM inference and KV caching
 - [ ] Optimisation algorithms
-- [ ] Evaluation metrics
 - [ ] ML debugging
 - [ ] Performance benchmarking
 
