@@ -15,7 +15,6 @@ from activations.softmax import softmax_np, softmax_torch
     ([[1, 2], [3, 4]], 1),
     ([[1, 2], [3, 4]], 0),
 ])
-
 def test_softmax(z, dim):
     x = torch.tensor(z, dtype=torch.float32)
     expected = torch.softmax(x, dim=dim)
