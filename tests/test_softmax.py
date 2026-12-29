@@ -22,3 +22,10 @@ def test_softmax(z, dim):
 
     torch.testing.assert_close(softmax_torch(x, dim=dim), expected)
     np.testing.assert_allclose(softmax_np(np.array(z), dim=dim), expected.numpy(), rtol=1e-5, atol=1e-8)
+
+def test_random_inputs():
+    rng = np.random.default_rng(0)
+    x = rng.normal(size=(4, 6, 8)) * 50
+    for dim in (0, 1, 2, -1):
+        expected = torch.softmax(torch.tensor(x), dim=dim).numpy()
+        np.testing.assert_allclose(softmax_np(x, dim=dim), expected, rtol=1e-6)
